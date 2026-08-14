@@ -1,0 +1,2 @@
+# CFD-Design-and-Analysis-of-a-Reverse-Flow-Micro-Gas-Turbine-Combustor
+The project aims to design and analyze a simple reverse-flow microturbine combustor using ANSYS Fluent CFD simulations. Gaseous methane fuel will be used to simplify combustion modeling and improve numerical stability. The long-term goal is to develop a manufacturable combustor configuration for a laboratory-scale microturbine engine.
